@@ -1,0 +1,1 @@
+"""Luxury lifestyle & wealth YouTube Shorts automation pipeline."""

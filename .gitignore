@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+output/
+*.mp4
+*.mp3
+*.wav
+client_secret*.json
+token.json
+.DS_Store
