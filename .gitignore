@@ -9,4 +9,5 @@ output/
 *.wav
 client_secret*.json
 token.json
+refresh_token.txt
 .DS_Store

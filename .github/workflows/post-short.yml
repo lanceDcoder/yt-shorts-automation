@@ -1,10 +1,11 @@
 name: Post YouTube Short
 
 on:
-  schedule:
-    # Twice daily, in UTC. Adjust the hours to your preferred posting times.
-    - cron: "0 9 * * *"
-    - cron: "0 17 * * *"
+  # Auto-posting is paused until the first real upload is reviewed.
+  # Re-enable these two cron lines once the preview is approved.
+  # schedule:
+  #   - cron: "0 9 * * *"
+  #   - cron: "0 17 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
