@@ -2,9 +2,10 @@ import argparse
 import json
 import os
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
-from . import assemble, config, footage, tts, upload
+from . import assemble, footage, quality, tts, upload
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -38,10 +39,6 @@ def main():
                         help="Assemble the video but do not upload or advance.")
     args = parser.parse_args()
 
-    _require_env(["PIXABAY_API_KEY"])
-    if not args.dry_run:
-        _require_env(["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"])
-
     calendar = _load_json(CONTENT / "calendar.json", [])
     state = _load_json(CONTENT / "state.json", {"next_index": 0})
     index = state.get("next_index", 0)
@@ -56,29 +53,62 @@ def main():
 
     script = calendar[index]
     print(f"[{index + 1}/{len(calendar)}] {script['title']}")
-
-    OUTPUT.mkdir(exist_ok=True)
     lines = [script["hook"]] + list(script["body"]) + [script["cta"]]
-    full_text = " ".join(lines)
+    footage.validate_scenes(script.get("scenes"), len(lines))
+    _require_env(["PIXABAY_API_KEY", "GEMINI_API_KEY"])
+    if not args.dry_run:
+        _require_env(["YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"])
 
-    voice = tts.synthesize(full_text, OUTPUT / "voice.mp3")
+    run_dir = OUTPUT / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    run_dir.mkdir(parents=True)
+    voice = run_dir / "voice.mp3"
+    words = tts.synthesize(lines, voice)
     duration = assemble.get_duration(voice)
-    print(f"Voiceover: {duration:.1f}s")
+    ranges = assemble.scene_ranges(words, duration, len(lines))
+    print(f"Voiceover: {duration:.1f}s; {len(words)} timestamped words.")
+    _save_json(run_dir / "word_timings.json", words)
 
-    clips = footage.fetch_clips(script["footage_keywords"],
-                                os.environ["PIXABAY_API_KEY"], OUTPUT)
-    print(f"Fetched {len(clips)} clips.")
+    excluded_ids = {}
+    for attempt in range(1, 3):
+        workdir = run_dir / f"attempt-{attempt}"
+        workdir.mkdir()
+        scenes, sources = footage.fetch_scenes(
+            script["scenes"], os.environ["PIXABAY_API_KEY"], workdir, excluded_ids=excluded_ids,
+        )
+        manifest = {
+            "script_id": script["id"],
+            "scenes": [dict(timing, narration=line) for timing, line in zip(ranges, lines)],
+            "sources": sources,
+        }
+        _save_json(workdir / "footage_manifest.json", manifest)
+        ass = assemble.build_ass(words, workdir / "captions.ass")
+        assemble.build_srt(words, workdir / "captions.srt")
+        video = assemble.assemble(scenes, words, voice, ass, workdir / "short.mp4")
+        print(f"Assembled attempt {attempt}: {video}")
+        report = quality.inspect(
+            video, script, words, manifest, workdir / "inspection", os.environ["GEMINI_API_KEY"],
+        )
+        print(f"Quality decision: {report['decision']}; report: {workdir / 'inspection' / 'quality-report.json'}")
+        if report["decision"] == "pass":
+            break
+        retry_shots = {(item["scene_index"], item["shot_index"]) for item in report["retry_shots"]}
+        pinned = any(script["scenes"][i]["shots"][j].get("approved_video_id") for i, j in retry_shots)
+        if attempt == 2 or not retry_shots or pinned:
+            raise RuntimeError("Video held by quality inspection; no upload or content-state advance.")
+        for source in sources:
+            key = (source["scene_index"], source["shot_index"])
+            if key in retry_shots:
+                excluded_ids.setdefault(key, set()).add(source["video_id"])
+        print("Replacing rejected footage and inspecting the entire new render once more.")
 
-    ass = assemble.build_ass(lines, duration, OUTPUT / "captions.ass")
-    video = assemble.assemble(clips, voice, ass, OUTPUT / "short.mp4")
-    print(f"Assembled: {video}")
+    quality.require_pass(report, video)
 
     description = script["description"]
     if "#Shorts" not in description:
         description += "\n\n#Shorts"
 
     if args.dry_run:
-        print("DRY RUN complete. Video saved to output/short.mp4 (not uploaded).")
+        print(f"DRY RUN passed inspection. Video saved to {video} (not uploaded).")
         return
 
     video_id = upload.upload(

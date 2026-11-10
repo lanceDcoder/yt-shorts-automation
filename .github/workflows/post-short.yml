@@ -35,9 +35,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Build and post the Short
+      - name: Run pipeline tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build, inspect, and post the Short
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -48,12 +52,30 @@ jobs:
             python -m pipeline.run
           fi
 
-      - name: Upload artifact on dry run
-        if: ${{ github.event.inputs.dry_run == 'true' }}
+      - name: Preserve inspection reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-inspection
+          retention-days: 3
+          if-no-files-found: ignore
+          path: |
+            output/**/quality-report.json
+            output/**/media-analysis.log
+            output/**/footage_manifest.json
+            output/**/word_timings.json
+
+      - name: Preserve dry-run or rejected previews
+        if: ${{ always() && (github.event.inputs.dry_run == 'true' || failure()) }}
         uses: actions/upload-artifact@v4
         with:
           name: short-preview
-          path: output/
+          retention-days: 3
+          if-no-files-found: ignore
+          path: |
+            output/**/short.mp4
+            output/**/captions.ass
+            output/**/captions.srt
 
       - name: Commit progress state
         if: ${{ success() && github.event.inputs.dry_run != 'true' }}

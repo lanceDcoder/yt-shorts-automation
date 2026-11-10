@@ -2,18 +2,29 @@
   {
     "id": "lux-001",
     "category": "aviation",
-    "hook": "This private jet costs more than most mansions.",
+    "hook": "What makes flying by private jet feel different?",
     "body": [
-      "A customized wide-body jet can top seventy million dollars.",
-      "Inside you will find a bedroom, a shower, and a conference room.",
-      "It can fly nearly anywhere on earth without stopping.",
-      "The real luxury is leaving whenever you choose."
+      "The journey starts with the aircraft, not a crowded departure gate.",
+      "Some cabins offer lounge seating and a place to work.",
+      "Picture tropical islands, snowy mountains, and a sparkling city skyline.",
+      "Routes still depend on the aircraft, fuel stops, and airport access."
     ],
-    "cta": "Follow for a look inside the world of the ultra rich.",
-    "title": "Inside A $70 Million Private Jet #Shorts",
-    "description": "A glimpse inside the world of ultra-long-range private jets. Luxury lifestyle and wealth, explained.\n\n#Shorts #Luxury #PrivateJet #Wealth",
+    "cta": "Which destination would you choose?",
+    "title": "Private Jet Travel: Cabins, Views, and Destinations #Shorts",
+    "description": "An introduction to private jet travel, illustrated with licensed stock footage. Clips are representative, not a tour of one specific aircraft.\n\n#Shorts #PrivateJet #LuxuryTravel",
     "tags": ["luxury", "private jet", "wealth", "luxury lifestyle", "billionaire", "rich lifestyle"],
-    "footage_keywords": ["private jet", "luxury airplane interior", "jet window clouds", "luxury travel"]
+    "scenes": [
+      {"shots": [{"query": "private jet", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"]]}]},
+      {"shots": [{"query": "private jet runway", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"], ["runway", "apron", "tarmac"]]}]},
+      {"shots": [{"query": "private jet cabin", "required_tags": [["aircraft", "jet", "airplane"], ["cabin", "interior"]]}]},
+      {"shots": [
+        {"query": "tropical island aerial", "required_tags": [["island", "islands"], ["tropical", "tropics", "palm"]]},
+        {"query": "snowy mountain", "required_tags": [["mountain", "mountains", "alps"], ["snow", "snowy", "winter"]]},
+        {"query": "city skyline night", "required_tags": [["city", "cityscape", "skyline"], ["night", "lights", "illuminated"]]}
+      ]},
+      {"shots": [{"query": "private jet flying", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"], ["flying", "flight", "airborne"]]}]},
+      {"shots": [{"query": "private jet", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"]]}]}
+    ]
   },
   {
     "id": "lux-002",
@@ -29,7 +40,14 @@
     "title": "5 Things Old Money Never Buys #Shorts",
     "description": "The quiet rules of old money style: timeless over trendy, quality over logos.\n\n#Shorts #OldMoney #QuietLuxury #Wealth",
     "tags": ["old money", "quiet luxury", "wealth", "luxury lifestyle", "style", "rich habits"],
-    "footage_keywords": ["luxury fashion", "classic watch", "tailored suit", "elegant interior"]
+    "scenes": [
+      {"shots": [{"query": "tailored suit", "required_tags": [["suit", "suits", "blazer"], ["fashion", "clothing", "tailor"]]}]},
+      {"shots": [{"query": "plain white shirt", "required_tags": [["shirt", "shirts"], ["plain", "white"]]}]},
+      {"shots": [{"query": "classic wristwatch", "required_tags": [["watch", "wristwatch"], ["classic", "vintage", "analog"]]}]},
+      {"shots": [{"query": "leather shoe repair", "required_tags": [["shoe", "shoes", "footwear"], ["repair", "shoemaker", "cobbler"]]}]},
+      {"shots": [{"query": "leather briefcase", "required_tags": [["briefcase", "bag"], ["leather"]]}]},
+      {"shots": [{"query": "tailored jacket", "required_tags": [["jacket", "blazer", "suit"], ["tailoring", "tailor", "fashion"]]}]}
+    ]
   },
   {
     "id": "lux-003",
@@ -45,7 +63,14 @@
     "title": "A Watch That Costs More Than A House #Shorts",
     "description": "Why rare watches reach auction prices that rival real estate.\n\n#Shorts #Watches #Luxury #Wealth",
     "tags": ["luxury watches", "watch collecting", "luxury", "wealth", "auction", "rolex"],
-    "footage_keywords": ["luxury watch", "watch closeup", "watchmaker", "elegant wrist watch"]
+    "scenes": [
+      {"shots": [{"query": "wristwatch closeup", "required_tags": [["watch", "wristwatch"], ["closeup", "close up", "macro"]]}]},
+      {"shots": [{"query": "vintage watch", "required_tags": [["watch", "wristwatch"], ["vintage", "antique", "classic"]]}]},
+      {"shots": [{"query": "antique pocket watch", "required_tags": [["watch", "pocket watch"], ["antique", "vintage", "old"]]}]},
+      {"shots": [{"query": "watch on wrist", "required_tags": [["watch", "wristwatch"], ["wrist", "hand", "wearing"]]}]},
+      {"shots": [{"query": "watch repair", "required_tags": [["watch", "wristwatch"], ["repair", "watchmaker", "mechanism"]]}]},
+      {"shots": [{"query": "mechanical watch gears", "required_tags": [["watch", "wristwatch"], ["gears", "mechanical", "mechanism"]]}]}
+    ]
   },
   {
     "id": "lux-004",
@@ -61,7 +86,14 @@
     "title": "What $100 Million Actually Buys You #Shorts",
     "description": "Breaking down the lifestyle a nine-figure fortune can support.\n\n#Shorts #Luxury #Wealth #Millionaire",
     "tags": ["luxury lifestyle", "wealth", "penthouse", "millionaire", "billionaire", "luxury real estate"],
-    "footage_keywords": ["luxury penthouse", "city skyline night", "infinity pool", "luxury mansion"]
+    "scenes": [
+      {"shots": [{"query": "mansion aerial", "required_tags": [["mansion", "estate", "villa"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "rooftop swimming pool", "required_tags": [["pool", "swimming pool"], ["rooftop", "roof"], ["city", "skyline", "urban"]]}]},
+      {"shots": [{"query": "yacht marina berth", "required_tags": [["yacht", "superyacht"], ["marina", "berth", "dock"]]}]},
+      {"shots": [{"query": "ocean view terrace", "required_tags": [["terrace", "balcony"], ["ocean", "sea", "coast"]]}]},
+      {"shots": [{"query": "yacht sailing ocean", "required_tags": [["yacht", "superyacht"], ["ocean", "sea"], ["sailing", "cruising", "underway"]]}]},
+      {"shots": [{"query": "mansion garden", "required_tags": [["mansion", "estate", "villa"], ["garden", "gardens", "grounds"]]}]}
+    ]
   },
   {
     "id": "lux-005",
@@ -77,7 +109,14 @@
     "title": "Cars That Cost More Than An Island #Shorts",
     "description": "Inside the invite-only world of multi-million dollar hypercars.\n\n#Shorts #Hypercars #Luxury #Wealth",
     "tags": ["hypercar", "luxury cars", "supercar", "wealth", "luxury lifestyle", "bugatti"],
-    "footage_keywords": ["supercar", "luxury sports car", "sports car driving", "luxury car showroom"]
+    "scenes": [
+      {"shots": [{"query": "supercar exterior", "required_tags": [["supercar", "hypercar", "sports car"]]}]},
+      {"shots": [{"query": "hypercar driving", "required_tags": [["hypercar", "supercar"], ["driving", "road", "track"]]}]},
+      {"shots": [{"query": "supercar showroom", "required_tags": [["supercar", "hypercar", "sports car"], ["showroom", "exhibition", "display"]]}]},
+      {"shots": [{"query": "car key handover", "required_tags": [["car", "automobile"], ["key", "keys"], ["hand", "hands", "handover"]]}]},
+      {"shots": [{"query": "supercar garage", "required_tags": [["supercar", "hypercar", "sports car"], ["garage", "showroom", "parked"]]}]},
+      {"shots": [{"query": "supercar closeup", "required_tags": [["supercar", "hypercar", "sports car"], ["closeup", "close up", "detail"]]}]}
+    ]
   },
   {
     "id": "lux-006",
@@ -93,7 +132,14 @@
     "title": "Inside The World's Biggest Superyachts #Shorts",
     "description": "Helipads, cinemas and pools at sea: the world of superyachts.\n\n#Shorts #Yacht #Luxury #Wealth",
     "tags": ["superyacht", "yacht", "luxury", "wealth", "luxury lifestyle", "billionaire toys"],
-    "footage_keywords": ["luxury yacht", "yacht ocean", "yacht deck", "superyacht aerial"]
+    "scenes": [
+      {"shots": [{"query": "superyacht aerial", "required_tags": [["superyacht", "yacht"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "superyacht side view", "required_tags": [["superyacht", "megayacht"], ["sea", "ocean", "harbor", "harbour"]]}]},
+      {"shots": [{"query": "yacht helipad", "required_tags": [["yacht", "superyacht", "megayacht"], ["helipad", "helicopter"]]}]},
+      {"shots": [{"query": "yacht shipyard", "required_tags": [["yacht", "superyacht"], ["shipyard", "construction", "building"]]}]},
+      {"shots": [{"query": "yacht crew deck", "required_tags": [["yacht", "superyacht"], ["crew", "sailor", "sailors"]]}]},
+      {"shots": [{"query": "yacht open sea", "required_tags": [["yacht", "superyacht"], ["sea", "ocean"]]}]}
+    ]
   },
   {
     "id": "lux-007",
@@ -109,7 +155,14 @@
     "title": "Why The Ultra Rich Dress So Simply #Shorts",
     "description": "Quiet luxury: how the wealthy signal quality without logos.\n\n#Shorts #QuietLuxury #OldMoney #Luxury",
     "tags": ["quiet luxury", "old money", "luxury fashion", "wealth", "style", "cashmere"],
-    "footage_keywords": ["minimal luxury fashion", "neutral outfit", "cashmere coat", "elegant street style"]
+    "scenes": [
+      {"shots": [{"query": "neutral outfit", "required_tags": [["outfit", "clothing", "fashion"], ["neutral", "beige", "minimal"]]}]},
+      {"shots": [{"query": "cashmere sweater", "required_tags": [["sweater", "knitwear", "jumper"], ["cashmere"]]}]},
+      {"shots": [{"query": "suit tailoring", "required_tags": [["suit", "jacket"], ["tailor", "tailoring", "sewing"]]}]},
+      {"shots": [{"query": "wool fabric closeup", "required_tags": [["fabric", "textile"], ["wool", "cashmere"], ["closeup", "close up", "texture"]]}]},
+      {"shots": [{"query": "tailored jacket outfit", "required_tags": [["jacket", "blazer", "suit"], ["fashion", "outfit", "clothing"]]}]},
+      {"shots": [{"query": "beige coat street", "required_tags": [["coat", "overcoat"], ["beige", "neutral"], ["street", "city", "outdoor"]]}]}
+    ]
   },
   {
     "id": "lux-008",
@@ -125,7 +178,14 @@
     "title": "Quiet Habits Of Self-Made Millionaires #Shorts",
     "description": "Common, observable habits among self-made millionaires. Educational, not financial advice.\n\n#Shorts #Wealth #Millionaire #Mindset",
     "tags": ["millionaire habits", "wealth mindset", "self made", "success habits", "money", "luxury lifestyle"],
-    "footage_keywords": ["morning routine", "reading book coffee", "luxury home office", "city sunrise"]
+    "scenes": [
+      {"shots": [{"query": "planning notebook desk", "required_tags": [["notebook", "planner"], ["writing", "planning"], ["desk", "office"]]}]},
+      {"shots": [{"query": "reading book coffee", "required_tags": [["book", "reading"], ["coffee", "cup"]]}]},
+      {"shots": [{"query": "budget calculator", "required_tags": [["calculator"], ["budget", "finance", "accounting", "money"]]}]},
+      {"shots": [{"query": "business laptop work", "required_tags": [["laptop", "computer"], ["business", "work", "entrepreneur"]]}]},
+      {"shots": [{"query": "daily planner writing", "required_tags": [["planner", "calendar", "schedule"], ["writing", "planning"]]}]},
+      {"shots": [{"query": "writing goals notebook", "required_tags": [["notebook", "journal", "planner"], ["writing", "planning"]]}]}
+    ]
   },
   {
     "id": "lux-009",
@@ -141,7 +201,14 @@
     "title": "A Penthouse With A Pool Above The Clouds #Shorts",
     "description": "Sky-high penthouses with private pools and endless views.\n\n#Shorts #Penthouse #Luxury #RealEstate",
     "tags": ["penthouse", "luxury real estate", "luxury home", "wealth", "skyline", "luxury lifestyle"],
-    "footage_keywords": ["penthouse view", "rooftop infinity pool", "city skyline", "luxury apartment interior"]
+    "scenes": [
+      {"shots": [{"query": "rooftop pool skyline", "required_tags": [["pool", "swimming pool"], ["rooftop", "roof"], ["skyline", "city"]]}]},
+      {"shots": [{"query": "rooftop swimming pool aerial", "required_tags": [["pool", "swimming pool"], ["rooftop", "roof"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "apartment window skyline", "required_tags": [["apartment", "penthouse", "interior"], ["window", "windows", "glass"], ["city", "skyline"]]}]},
+      {"shots": [{"query": "penthouse living room", "required_tags": [["penthouse", "apartment"], ["living room", "interior"]]}]},
+      {"shots": [{"query": "balcony city view", "required_tags": [["balcony", "terrace"], ["city", "skyline", "cityscape"]]}]},
+      {"shots": [{"query": "apartment interior tour", "required_tags": [["apartment", "penthouse"], ["interior", "living room"]]}]}
+    ]
   },
   {
     "id": "lux-010",
@@ -157,7 +224,14 @@
     "title": "Handbags That Cost More Than A Car #Shorts",
     "description": "Inside the waitlisted, auction-record world of ultra luxury handbags.\n\n#Shorts #Luxury #Handbag #Wealth",
     "tags": ["luxury handbag", "designer bag", "luxury fashion", "wealth", "hermes", "luxury lifestyle"],
-    "footage_keywords": ["luxury handbag", "designer boutique", "fashion accessories", "luxury shopping"]
+    "scenes": [
+      {"shots": [{"query": "leather handbag closeup", "required_tags": [["handbag", "purse"], ["leather"]]}]},
+      {"shots": [{"query": "crocodile handbag", "required_tags": [["handbag", "purse", "bag"], ["crocodile", "alligator", "exotic leather"]]}]},
+      {"shots": [{"query": "handbag boutique", "required_tags": [["handbag", "handbags", "purse"], ["boutique", "shop", "store"]]}]},
+      {"shots": [{"query": "handbag display", "required_tags": [["handbag", "handbags", "purse"], ["display", "showcase", "exhibition"]]}]},
+      {"shots": [{"query": "leather bag stitching", "required_tags": [["bag", "handbag", "purse"], ["leather"], ["stitching", "sewing", "craftsmanship", "handmade"]]}]},
+      {"shots": [{"query": "handbag collection", "required_tags": [["handbag", "handbags", "purse"], ["collection", "display", "fashion"]]}]}
+    ]
   },
   {
     "id": "lux-011",
@@ -173,7 +247,14 @@
     "title": "Old Money vs New Money: The Real Difference #Shorts",
     "description": "How old money and new money approach spending, status and privacy.\n\n#Shorts #OldMoney #Wealth #Luxury",
     "tags": ["old money", "new money", "wealth", "luxury lifestyle", "money mindset", "rich vs wealthy"],
-    "footage_keywords": ["classic estate", "art gallery", "luxury watch", "countryside manor"]
+    "scenes": [
+      {"shots": [{"query": "country manor", "required_tags": [["manor", "estate", "mansion"], ["country", "countryside", "rural"]]}]},
+      {"shots": [{"query": "sports car city", "required_tags": [["sports car", "supercar"], ["city", "street", "urban"]]}]},
+      {"shots": [{"query": "art gallery paintings", "required_tags": [["gallery", "museum"], ["painting", "paintings", "art"]]}]},
+      {"shots": [{"query": "gated estate", "required_tags": [["estate", "mansion", "manor"], ["gate", "gates", "gated"]]}]},
+      {"shots": [{"query": "country estate garden", "required_tags": [["estate", "manor", "mansion"], ["garden", "gardens", "grounds"]]}]},
+      {"shots": [{"query": "historic manor exterior", "required_tags": [["manor", "estate", "mansion"], ["historic", "historical", "heritage"]]}]}
+    ]
   },
   {
     "id": "lux-012",
@@ -189,7 +270,14 @@
     "title": "Inside A Hotel Suite That Costs A Fortune #Shorts",
     "description": "Butlers, private chefs and cinemas: the world's most expensive hotel suites.\n\n#Shorts #LuxuryTravel #Luxury #Wealth",
     "tags": ["luxury hotel", "luxury travel", "hotel suite", "wealth", "luxury lifestyle", "travel"],
-    "footage_keywords": ["luxury hotel suite", "luxury hotel lobby", "hotel butler", "luxury bedroom"]
+    "scenes": [
+      {"shots": [{"query": "hotel suite interior", "required_tags": [["hotel", "resort"], ["suite", "room", "interior"]]}]},
+      {"shots": [{"query": "hotel suite bedroom", "required_tags": [["hotel", "resort"], ["bedroom", "bed", "suite"]]}]},
+      {"shots": [{"query": "chef plating food", "required_tags": [["chef", "cook"], ["plating", "cooking", "kitchen"], ["food", "dish", "meal"]]}]},
+      {"shots": [{"query": "spa massage", "required_tags": [["spa", "wellness"], ["massage", "treatment"]]}]},
+      {"shots": [{"query": "hotel concierge", "required_tags": [["hotel", "resort"], ["concierge", "reception", "receptionist"]]}]},
+      {"shots": [{"query": "resort hotel exterior", "required_tags": [["hotel", "resort"], ["exterior", "building", "architecture"]]}]}
+    ]
   },
   {
     "id": "lux-013",
@@ -205,7 +293,14 @@
     "title": "The Car Brand You Can't Just Buy #Shorts",
     "description": "Why some hypercar makers choose their buyers instead of the other way around.\n\n#Shorts #Hypercars #Luxury #Cars",
     "tags": ["hypercar", "luxury cars", "ferrari", "luxury lifestyle", "wealth", "exclusive cars"],
-    "footage_keywords": ["luxury car dealership", "sports car night", "car keys luxury", "supercar engine"]
+    "scenes": [
+      {"shots": [{"query": "supercar showroom", "required_tags": [["supercar", "hypercar", "sports car"], ["showroom", "dealership", "display"]]}]},
+      {"shots": [{"query": "car dealership customer", "required_tags": [["car", "automobile"], ["dealership", "showroom"], ["customer", "salesman", "people"]]}]},
+      {"shots": [{"query": "classic sports car", "required_tags": [["sports car", "supercar"], ["classic", "vintage", "historic"]]}]},
+      {"shots": [{"query": "hypercar display", "required_tags": [["hypercar", "supercar"], ["display", "showroom", "exhibition"]]}]},
+      {"shots": [{"query": "car key handover", "required_tags": [["car", "automobile"], ["key", "keys"], ["hand", "hands", "handover"]]}]},
+      {"shots": [{"query": "sports car engine", "required_tags": [["sports car", "supercar"], ["engine", "motor"]]}]}
+    ]
   },
   {
     "id": "lux-014",
@@ -221,7 +316,14 @@
     "title": "What The Wealthy Collect Instead Of Cash #Shorts",
     "description": "A look at passion assets: art, cars, watches, wine and whisky. Not financial advice.\n\n#Shorts #Collecting #Luxury #Wealth",
     "tags": ["luxury collecting", "art collection", "classic cars", "wealth", "fine wine", "luxury lifestyle"],
-    "footage_keywords": ["art gallery", "wine cellar", "classic car", "luxury watch collection"]
+    "scenes": [
+      {"shots": [{"query": "art gallery exhibition", "required_tags": [["art", "painting", "paintings"], ["gallery", "exhibition", "museum"]]}]},
+      {"shots": [{"query": "classic car collection", "required_tags": [["car", "cars", "automobile"], ["classic", "vintage", "antique"]]}]},
+      {"shots": [{"query": "wine cellar bottles", "required_tags": [["wine"], ["cellar", "wine cellar"], ["bottles", "bottle"]]}]},
+      {"shots": [{"query": "watch inspection hands", "required_tags": [["watch", "wristwatch"], ["hand", "hands", "watchmaker"]]}]},
+      {"shots": [{"query": "antique pocket watch", "required_tags": [["watch", "pocket watch"], ["antique", "vintage", "historic"]]}]},
+      {"shots": [{"query": "gallery painting closeup", "required_tags": [["painting", "paintings"], ["gallery", "museum", "exhibition"]]}]}
+    ]
   },
   {
     "id": "lux-015",
@@ -237,7 +339,14 @@
     "title": "Flying Private vs First Class #Shorts",
     "description": "Why private aviation is a completely different experience from first class.\n\n#Shorts #PrivateJet #LuxuryTravel #Wealth",
     "tags": ["private jet", "first class", "luxury travel", "wealth", "luxury lifestyle", "flying private"],
-    "footage_keywords": ["private jet boarding", "airport luxury terminal", "jet interior", "first class cabin"]
+    "scenes": [
+      {"shots": [{"query": "private jet", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"]]}]},
+      {"shots": [{"query": "private airport terminal", "required_tags": [["airport", "aviation"], ["terminal", "fbo"], ["private", "business"]]}]},
+      {"shots": [{"query": "private jet boarding", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"], ["boarding", "stairs", "stairway"]]}]},
+      {"shots": [{"query": "private jet apron", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"], ["apron", "tarmac", "parked"]]}]},
+      {"shots": [{"query": "private jet takeoff", "required_tags": [["jet", "aircraft", "airplane"], ["private", "business"], ["takeoff", "take off", "departure"]]}]},
+      {"shots": [{"query": "private jet cabin", "required_tags": [["jet", "aircraft", "airplane"], ["cabin", "interior"], ["private", "business"]]}]}
+    ]
   },
   {
     "id": "lux-016",
@@ -253,7 +362,14 @@
     "title": "The Most Expensive Street In The World #Shorts",
     "description": "Inside billionaire rows where homes trade for nine figures.\n\n#Shorts #LuxuryRealEstate #Billionaire #Wealth",
     "tags": ["billionaire row", "luxury real estate", "mansion", "wealth", "luxury lifestyle", "most expensive"],
-    "footage_keywords": ["luxury mansion", "gated estate", "aerial mansion", "luxury neighborhood"]
+    "scenes": [
+      {"shots": [{"query": "mansion neighborhood aerial", "required_tags": [["mansion", "mansions", "villas"], ["neighborhood", "residential", "street"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "mansion lined street", "required_tags": [["mansion", "mansions", "villas"], ["street", "road", "neighborhood"]]}]},
+      {"shots": [{"query": "mansion exterior", "required_tags": [["mansion", "estate", "villa"], ["exterior", "architecture", "building"]]}]},
+      {"shots": [{"query": "estate gardens aerial", "required_tags": [["estate", "mansion", "manor"], ["garden", "gardens", "grounds"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "gated mansion", "required_tags": [["mansion", "estate", "villa"], ["gate", "gates", "gated", "security"]]}]},
+      {"shots": [{"query": "residential mansions aerial", "required_tags": [["mansion", "mansions", "villas"], ["residential", "neighborhood", "street"], ["aerial", "drone"]]}]}
+    ]
   },
   {
     "id": "lux-017",
@@ -269,7 +385,14 @@
     "title": "How The Ultra Rich Protect Their Time #Shorts",
     "description": "Time is the real luxury: how the wealthy guard their hours. Educational content.\n\n#Shorts #Wealth #Mindset #Luxury",
     "tags": ["wealth mindset", "time management", "ultra rich", "success", "luxury lifestyle", "productivity"],
-    "footage_keywords": ["luxury home office", "watch closeup", "city business district", "planning notebook"]
+    "scenes": [
+      {"shots": [{"query": "wristwatch closeup", "required_tags": [["watch", "wristwatch"], ["closeup", "close up", "macro"]]}]},
+      {"shots": [{"query": "office team meeting", "required_tags": [["office", "business"], ["team", "meeting", "colleagues"]]}]},
+      {"shots": [{"query": "calendar planning desk", "required_tags": [["calendar", "planner", "schedule"], ["desk", "office"]]}]},
+      {"shots": [{"query": "home cleaning service", "required_tags": [["cleaning", "cleaner", "housekeeping"], ["home", "house", "room"]]}]},
+      {"shots": [{"query": "hourly planner writing", "required_tags": [["planner", "calendar", "schedule"], ["writing", "planning"]]}]},
+      {"shots": [{"query": "writing goals notebook", "required_tags": [["notebook", "journal", "planner"], ["writing", "planning"]]}]}
+    ]
   },
   {
     "id": "lux-018",
@@ -285,7 +408,14 @@
     "title": "The Hidden Cost Of Owning A Superyacht #Shorts",
     "description": "Beyond the price tag: docking, crew and upkeep of a superyacht.\n\n#Shorts #Yacht #Luxury #Wealth",
     "tags": ["superyacht", "yacht cost", "luxury", "wealth", "luxury lifestyle", "yacht life"],
-    "footage_keywords": ["yacht marina", "superyacht harbor", "yacht deck sunset", "luxury marina aerial"]
+    "scenes": [
+      {"shots": [{"query": "yacht marina", "required_tags": [["yacht", "superyacht"], ["marina", "dock", "harbor", "harbour"]]}]},
+      {"shots": [{"query": "superyacht docking", "required_tags": [["superyacht", "yacht"], ["docking", "mooring", "berth"], ["marina", "harbor", "harbour"]]}]},
+      {"shots": [{"query": "yacht deck cleaning", "required_tags": [["yacht", "superyacht"], ["cleaning", "maintenance", "washing"]]}]},
+      {"shots": [{"query": "yacht engine maintenance", "required_tags": [["yacht", "superyacht"], ["engine", "motor"], ["maintenance", "repair", "mechanic"]]}]},
+      {"shots": [{"query": "yacht refueling", "required_tags": [["yacht", "superyacht"], ["fuel", "refueling", "refuelling", "refuel"]]}]},
+      {"shots": [{"query": "yacht harbor sunset", "required_tags": [["yacht", "superyacht"], ["harbor", "harbour", "marina"], ["sunset", "dusk"]]}]}
+    ]
   },
   {
     "id": "lux-019",
@@ -301,7 +431,14 @@
     "title": "Stealth Wealth Brands You Can't Spot #Shorts",
     "description": "No-logo luxury: the brands behind stealth wealth style.\n\n#Shorts #QuietLuxury #StealthWealth #Luxury",
     "tags": ["stealth wealth", "quiet luxury", "luxury fashion", "old money", "wealth", "no logo"],
-    "footage_keywords": ["minimal fashion", "knit sweater detail", "neutral luxury outfit", "tailoring detail"]
+    "scenes": [
+      {"shots": [{"query": "neutral clothing outfit", "required_tags": [["clothing", "outfit", "fashion"], ["neutral", "beige", "minimal"]]}]},
+      {"shots": [{"query": "plain white t shirt", "required_tags": [["t-shirt", "t shirt", "shirt"], ["plain", "white"]]}]},
+      {"shots": [{"query": "knit sweater detail", "required_tags": [["sweater", "jumper", "knitwear"], ["knit", "knitted", "wool", "cashmere"]]}]},
+      {"shots": [{"query": "wool fabric closeup", "required_tags": [["fabric", "textile"], ["wool", "cashmere"], ["closeup", "close up", "texture"]]}]},
+      {"shots": [{"query": "jacket lapel closeup", "required_tags": [["jacket", "blazer", "suit"], ["lapel", "detail", "closeup", "close up"]]}]},
+      {"shots": [{"query": "beige coat outfit", "required_tags": [["coat", "overcoat"], ["beige", "neutral"], ["outfit", "fashion", "clothing"]]}]}
+    ]
   },
   {
     "id": "lux-020",
@@ -317,6 +454,13 @@
     "title": "What Billionaires Spend On Instead Of Things #Shorts",
     "description": "From polar expeditions to space flights: the experience economy of the ultra rich.\n\n#Shorts #Luxury #Billionaire #Experiences",
     "tags": ["luxury experiences", "billionaire", "wealth", "luxury travel", "luxury lifestyle", "exclusive travel"],
-    "footage_keywords": ["antarctica expedition", "luxury travel", "private island", "yacht ocean sunset"]
+    "scenes": [
+      {"shots": [{"query": "scuba diving coral reef", "required_tags": [["diver", "diving", "scuba"], ["coral", "reef"]]}]},
+      {"shots": [{"query": "antarctica expedition ship", "required_tags": [["antarctica", "antarctic"], ["ship", "vessel", "expedition"]]}]},
+      {"shots": [{"query": "tropical island aerial", "required_tags": [["island", "islands"], ["tropical", "tropics", "palm"], ["aerial", "drone"]]}]},
+      {"shots": [{"query": "northern lights night", "required_tags": [["aurora", "northern lights", "aurora borealis"], ["night", "sky"]]}]},
+      {"shots": [{"query": "kayaking icebergs", "required_tags": [["kayak", "kayaking"], ["iceberg", "icebergs", "arctic", "antarctica"]]}]},
+      {"shots": [{"query": "hot air balloon flight", "required_tags": [["hot air balloon", "balloon", "balloons"], ["flight", "flying", "sky"]]}]}
+    ]
   }
 ]
